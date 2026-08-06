@@ -1,25 +1,104 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>Starter Meal Menu</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drinks Menu</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body class="meals-page">
 
-<h1> Starter Meals Menu</h1>
+<body class="drinks-page">
 
-<ul>
-    <li><a href="chicken%20starter.html">Chicken starter</a></li>
-    <li><a href="chorizo%20starter.html">Chorizo Chroquettes starter</a></li>
-    <li><a href="green%20salad%20starter.html">Green salad starter</a></li>
-    <li><a href="muffin%20pan%20satay%20chicken%20starter.html">Muffin pan satay Chicken</a></li>
-    <li><a href="prawn%20and%20ginger%20dumplings.html">Prawn and ginger dumplings</a></li>
-    <li><a href="airfryer%20triple%20cheese%20starter.html">airfryer triple cheese boulders</a></li>
-    <li><a href="brie%20and%20cranberry.html">Brie and cranberry mashed potatoes</a></li>
- 
-</ul>
+    <header class="dark-header">
+        <h1>STARTER MENU</h1>
+    </header>
 
-<a href="index.html">⬅ Back Home</a>
+    <div class="drinks-container">
+
+        <div class="drink-card">
+            <h2 class="category-heading">triple cheese starter</h2>
+
+            <img src="images/airfryer triple cheese boulders starter.jpg" alt="Starter" width="300">
+
+            <p><strong>Price:</strong> R30</p>
+            <p><strong>Serving Size:</strong> 1 person</p>
+
+             <h3>Extras</h3>
+
+        <ul>
+    <input type="checkbox">Extra cheese</label>
+     <input type="checkbox">Olives</label>
+     </ul>
+    </div>
+
+        <div class="drink-card">
+            <h2 class="category-heading">Muffin pan Satay Chicken Starter</h2>
+
+            <img src="images/muffin pan satay chicken roti cups starter.jpg" alt="Muffin pan satay chicken starter" width="300">
+
+            <p><strong>Price:</strong> R45</p>
+            <p><strong>Serving Size:</strong> 1 person</p>
+
+            <h3>Extras</h3>
+
+            <ul>
+                    <input type="checkbox">extra chicken</label>
+                    <input type="checkbox">cheese</label>
+                    
+        </ul>
+        </div>
+
+        <div class="drink-card">
+            <h2 class="category-heading">Green salad vegetarian Starter</h2>
+
+            <img src="images/green salad starter.jpg" alt="Green salad starter" width="200">
+
+            <p><strong>Price:</strong> R35</p>
+            <p><strong>Serving Size:</strong> 1 person</p>
+            
+            <h3>Salad dressing and extras</h3>
+
+            <ul>
+                <input type="checkbox">Basic Vinaigrette</label>
+                     <input type="checkbox">Italian creamy salad dressing</label>
+                        <input type="checkbox">cheese</label>  
+            
+            </ul>
+        </div>
+
+        <div class="drink-card">
+            <h2 class="category-heading">Chorizo Starter</h2>
+
+            <img src="images/chorizo chroquettes starter.jpg" alt="Chorizo Starter" width="200">
+
+            <p><strong>Price:</strong> R55</p>
+            <p><strong>Serving Size:</strong> 1 person</p>
+
+            <h3>Extras</h3>
+
+            <ul>
+                 <input type="checkbox">Garlic Sauce</label>
+                    <input type="checkbox">Cheese sauce</label>
+                    <input type="checkbox">olives</label>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="order-section">
+        <h3>Special Requests</h3>
+
+        <form action="order.html">
+            <textarea placeholder="Add your notes here..."></textarea>
+            <br><br>
+
+            <input type="submit" value="Place Order" class="btn-submit">
+        </form>
+
+        <br>
+ <a href="beef burger.html">⬅ Back to order</a>
+        <a href="index.html">⬅ Back Home</a>
+    </div>
 
 </body>
 </html>
