@@ -17,7 +17,7 @@
         
         <div class="drink-card">
         
-            <img src="images/burger%20full%20course%20meal.jpg" alt="Beef Burger" width="600">
+            <img src="images/burger%20full%20course%20meal.jpg" alt="Beef Burger" class="meal-image">
 
             <p><strong>Price:</strong> R75</p>
             <p><strong>Serving Size:</strong> 1 person</p>
@@ -27,13 +27,14 @@
             </p>
 
             <h3>Extras</h3>
-            <ul>
-           
-<label><input type="checkbox"> Extra Cheese (+R10)</label>
+            
+    <ul class="extras-list">
+    <li><label><input type="checkbox"> Extra Cheese (+R10)</label></li>
 
-<label><input type="checkbox"> Chips (+R20)</label>
-
-<label><input type="checkbox"> Onion Rings (+R18)</label>
+    <li><label><input type="checkbox"> Chips (+R20)</label></li>
+    
+    <li><label><input type="checkbox"> Onion Rings (+R18)</label></li>
+</ul>
 
      <h2></h2>
 
@@ -42,23 +43,21 @@
     <a href="drinks.html"> Drinks</a>
         </div>
    
-</div>
+<div class="order-section">
+<h3>Special Requests</h3>
 
+<form action="order.html">
+    <textarea class="notes-box" placeholder="Add your notes here..."></textarea>
+    <input type="submit" value="Place Order">
+</form>
 
-    <div class="order-section">
-        <h3>Special Requests</h3>
-
-        <form action="order.html">
-            <textarea placeholder="Add your notes here..."></textarea>
-            <br><br>
-
-            <input type="submit" value="Place Order" class="btn-submit">
-        </form>
-
-        <br>
-
-        <a href="meals.html">⬅ Back to Menu</a>
+    <a href="meals.html">⬅ Back to Menu</a>
+           
     </div>
-
-</body>
+            
+        </div>
+        
+    </div>
+	
+    </body>      
 </html>
