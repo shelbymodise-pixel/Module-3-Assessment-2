@@ -1,25 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>Starter Meal Menu</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drinks Menu</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body class="meals-page">
 
-<h1> Starter Meals Menu</h1>
+<body class="drinks-page">
 
-<ul>
-    <li><a href="chicken%20starter.html">Chicken starter</a></li>
-    <li><a href="chorizo%20starter.html">Chorizo Chroquettes starter</a></li>
-    <li><a href="green%20salad%20starter.html">Green salad starter</a></li>
-    <li><a href="muffin%20pan%20satay%20chicken%20starter.html">Muffin pan satay Chicken</a></li>
-    <li><a href="prawn%20and%20ginger%20dumplings.html">Prawn and ginger dumplings</a></li>
-    <li><a href="airfryer%20triple%20cheese%20starter.html">airfryer triple cheese boulders</a></li>
-    <li><a href="brie%20and%20cranberry.html">Brie and cranberry mashed potatoes</a></li>
- 
-</ul>
+    <header class="dark-header">
+        <h1>STARTER MENU</h1>
+    </header>
 
-<a href="index.html">⬅ Back Home</a>
+    <div class="drinks-container">
+
+    <div class="drink-card">
+            <h2 class="category-heading">Green salad vegetarian Starter</h2>
+
+            <img src="images/green salad starter.jpg" alt="Green salad starter" width="200">
+
+            <p><strong>Price:</strong> R35</p>
+            <p><strong>Serving Size:</strong> 1 person</p>
+            
+            <h3>Salad dressing and extras</h3>
+
+            <ul>
+                <li><label><input type="checkbox">Basic Vinaigrette</label></li>
+                <li><label><input type="checkbox">Italian creamy salad dressing</label></li>
+                <li><label><input type="checkbox">cheese</label></li>  
+            
+            </ul>
+        </div>
+
+        <div class="drink-card">
+            <h2 class="category-heading">Chorizo Starter</h2>
+
+            <img src="images/chorizo chroquettes starter.jpg" alt="Chorizo Starter" width="200">
+
+            <p><strong>Price:</strong> R55</p>
+            <p><strong>Serving Size:</strong> 1 person</p>
+
+            <h3>Extras</h3>
+
+            <ul>
+                <li><label><input type="checkbox">Garlic Sauce</label></li>
+                <li><label><input type="checkbox">Cheese sauce</label></li>
+                <li><label><input type="checkbox">olives</label></li>
+            </ul>
+        </div>
+
+        <div class="drink-card">
+            <h2 class="category-heading">Prawn and dumpling Starter</h2>
+
+            <img src="images/prawn and ginger dumpling starter.jpeg" alt="Prawn and dumpling Starter" width="200">
+
+            <p><strong>Price:</strong> R50</p>
+            <p><strong>Serving Size:</strong> 1 person</p>
+
+            <h3>Extras</h3>
+
+            <ul>
+                <li><label><input type="checkbox">Garlic Sauce</label></li>
+                <li><label><input type="checkbox">Cheese sauce</label></li>
+                <li><label><input type="checkbox">olives</label></li>
+            </ul>
+        </div>
+    
+<div class="drink-card">
+            <h2 class="category-heading">Smoked Salom Rolls Starter</h2>
+
+            <img src="images/smoked salmon rolls stater.jpeg" alt="Smoked Salom Starter" width="200">
+
+            <p><strong>Price:</strong> R40</p>
+            <p><strong>Serving Size:</strong> 1 person</p>
+
+            <h3>Extras</h3>
+
+            <ul>
+                <li><label><input type="checkbox">Garlic Sauce</label></li>
+                <li><label><input type="checkbox">olives</label><li>
+            </ul>
+                
+        </div>
+    </div>
+        
+ <div class="order-section">
+        <h3>Special Requests</h3>
+
+        <form action="order.html">
+            <textarea class="notes-box" placeholder="Add your notes here..."></textarea>
+            <br><br>
+            <input type="submit" value="Place Order" class="btn-submit">
+        </form>
+
+        <br><br>
+        <div class="categories">
+            <a href="meals.html">⬅ Back to order</a>
+            <a href="index.html">⬅ Back Home</a>
+        </div>
+    </div>
 
 </body>
 </html>

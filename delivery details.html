@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="drinks-page">
+
+    <header class="dark-header">
+        <h1>DELIVERY DETAILS</h1>
+    </header>
+
+    <div class="delivery-container">
+        <div class="delivery-card">
+            <h2>Enter Delivery Information</h2>
+            
+            <form action="thankyou.html" method="POST" class="delivery-form">
+                
+               
+                <div class="form-group-row">
+                    <div class="form-group">
+                        <label for="fullname">Full Name *</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="e.g. John Doe" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="e.g. 082 123 4567" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="e.g. john@example.com">
+                </div>
+
+       
+                <div class="form-group">
+                    <label for="street">Street Address *</label>
+                    <input type="text" id="street" name="street" placeholder="House/Apartment number & Street name" required>
+                </div>
+
+                <div class="form-group-row">
+                    <div class="form-group">
+                        <label for="suburb">Suburb / Neighborhood *</label>
+                        <input type="text" id="suburb" name="suburb" placeholder="e.g. Sandton" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="city">City *</label>
+                        <input type="text" id="city" name="city" placeholder="e.g. Johannesburg" required>
+                    </div>
+
+                    <div class="form-group short-input">
+                        <label for="postal">Postal Code *</label>
+                        <input type="text" id="postal" name="postal" placeholder="e.g. 2196" required>
+                    </div>
+                </div>
+
+    
+                <div class="form-group">
+                    <label for="address-type">Address Type</label>
+                    <select id="address-type" name="address_type">
+                        <option value="residential">House / Residential</option>
+                        <option value="apartment">Apartment / Complex (Include Gate Code)</option>
+                        <option value="business">Business / Office</option>
+                    </select>
+                </div>
+
+                <!-- Special Delivery Instructions -->
+                <div class="form-group">
+                    <label for="instructions">Delivery Instructions (Optional)</label>
+                    <textarea id="instructions" name="instructions" class="notes-box" placeholder="e.g. Leave at gate, ring doorbell twice, complex gate code #1234..."></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <input type="submit" value="Confirm & Complete Order" class="btn-submit">
+                </div>
+            </form>
+
+            <div class="categories">
+                <a href="order.html">⬅ Back to Order</a>
+                <a href="index.html">🏠 Home</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
